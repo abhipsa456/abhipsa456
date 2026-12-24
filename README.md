@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Abhipsa 👋
 
-<!--
-**abhipsa456/abhipsa456** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 2nd year B.Tech CSE (AI & ML) student who enjoys building practical apps with Python.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
+**[SmartSpend](https://github.com/abhipsa456/SmartSpend)**: a personal expense tracker with spending prediction.
+Try the live app: https://smartspendexpense.streamlit.app/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools
+Python · Streamlit · Git and GitHub
+
+## 🌱 Currently learning
+Data analysis and machine learning

@@ -1,6 +1,6 @@
 # Hi, I'm Abhipsa 👋
 
-I'm a 2nd year B.Tech CSE (AI & ML) student who enjoys building practical apps with Python.
+I'm a 2nd year B.Tech CSE (AI & ML) student who enjoys building practical apps and websites.
 
 ## 🚀 Featured project
 **[SmartSpend](https://github.com/abhipsa456/SmartSpend)**: a personal expense tracker with spending prediction.
